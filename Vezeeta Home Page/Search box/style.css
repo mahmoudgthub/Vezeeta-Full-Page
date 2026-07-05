@@ -1,0 +1,285 @@
+/* ==========================================================
+   CSS VARIABLES
+   ========================================================== */
+   :root {
+    --primary-blue: #0070D9;
+    --primary-red: #F51616;
+    --primary-red-hover: #D41212;
+    --bg-white: #FFFFFF;
+    --bg-light-hover: #FAFAFA;
+    --border-color: #E6E6E6;
+    --text-dark: #333333;
+    --text-gray: #777777;
+    --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --border-radius-main: 16px;
+    --border-radius-inner: 8px;
+    --transition-fast: 0.25s ease;
+}
+
+/* ==========================================================
+   RESET & BASE STYLES
+   ========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #F8F8F8; /* Subtle background to pop the widget */
+    color: var(--text-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+
+/* ==========================================================
+   MAIN WIDGET CONTAINER
+   ========================================================== */
+.vezeeta-widget {
+    background-color: var(--bg-white);
+    border-radius: var(--border-radius-main);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.vezeeta-widget:hover {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* ==========================================================
+   TOP TABS ROW
+   ========================================================== */
+.tabs-header {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--bg-white);
+}
+
+.tab-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding: 24px 0;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    margin-bottom: -1px; /* Overlap the bottom border */
+}
+
+.tab-content-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.tab-text {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.tab-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-gray);
+    transition: color var(--transition-fast);
+}
+
+.tab-subtitle {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-gray);
+    margin-top: 4px;
+}
+
+.tab-icon {
+    font-size: 30px;
+    color: var(--text-gray);
+    transition: color var(--transition-fast);
+}
+
+/* Active Tab Styles */
+.tab-btn.active {
+    border-bottom-color: var(--primary-blue);
+}
+
+.tab-btn.active .tab-title,
+.tab-btn.active .tab-icon {
+    color: var(--primary-blue);
+}
+
+.tab-btn:hover:not(.active) {
+    background-color: var(--bg-light-hover);
+}
+
+/* ==========================================================
+   BOTTOM SEARCH BAR
+   ========================================================== */
+.search-body {
+    padding: 24px;
+    background-color: var(--bg-white);
+}
+
+.search-form {
+    display: flex;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-inner);
+    height: 70px;
+    overflow: hidden; /* Clips the red button perfectly */
+    background-color: var(--bg-white);
+}
+
+/* Individual Search Column */
+.search-field {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-left: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+    position: relative;
+}
+
+.search-field:hover, .search-field:focus-visible {
+    background-color: var(--bg-light-hover);
+    outline: none;
+}
+
+/* Remove border from the last input before the button */
+.search-field:nth-child(4) {
+    border-left: none;
+}
+
+.field-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Label Row (Icon + Text) */
+.label-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 2px;
+}
+
+.field-icon {
+    font-size: 14px;
+    color: var(--primary-blue);
+}
+
+.field-label {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--text-gray);
+}
+
+/* Value Row (Large Placeholder) */
+.value-row {
+    display: flex;
+}
+
+.field-value {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Left Chevron Icon */
+.chevron-icon {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-right: 12px;
+}
+
+/* ==========================================================
+   SEARCH BUTTON
+   ========================================================== */
+.submit-btn {
+    flex-basis: 140px;
+    min-width: 140px;
+    background-color: var(--primary-red);
+    color: var(--bg-white);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), transform var(--transition-fast);
+    /* Border radius is inherited by the parent's overflow hidden */
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-red-hover);
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+.btn-text {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.btn-icon {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ==========================================================
+   RESPONSIVENESS
+   ========================================================== */
+@media (max-width: 992px) {
+    .search-form {
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .search-field {
+        flex-basis: 50%;
+        height: 70px;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .search-field:nth-child(2), .search-field:nth-child(4) {
+        border-left: none;
+    }
+    .submit-btn {
+        flex-basis: 100%;
+        height: 70px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tabs-header {
+        flex-direction: column;
+    }
+    .tab-btn {
+        border-bottom: 1px solid var(--border-color);
+        padding: 16px 0;
+    }
+    .tab-btn.active {
+        border-bottom: 3px solid var(--primary-blue);
+    }
+    .search-field {
+        flex-basis: 100%;
+        border-left: none !important;
+    }
+}

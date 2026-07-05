@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+
+   <!-- Bootstrap RTL -->
+   <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.rtl.min.css">
+
+   <!-- Bootstrap Icons -->
+   <link rel="stylesheet" href="bootstrap-icons-1.13.1/bootstrap-icons.css">
+
+   <!-- CSS File -->
+   <link rel="stylesheet" href="style.css">
+
+   <!-- Cairo font -->
+   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+   <!-- intl-tel-input library -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.2/build/css/intlTelInput.css">
+
+</head>
+
+<body>
+
+   <!-- Header -->
+   <header class="site-header">
+      <div class="container">
+         <div class="header-inner">
+            <div class="logo">
+               <a href="home.html"><img src="image/whitelogowithdotcom.webp" alt=""></a>
+            </div>
+         </div>
+      </div>
+   </header>
+
+   <!-- Main Content -->
+   <main class="main-content">
+      <div class="container">
+         <div class="row justify-content-center g-4">
+
+            <!-- Right Column: Doctor Card -->
+            <div class="col-12 col-lg-4 col-xl-4">
+               <div class="doctor-card">
+                  <div class="doctor-card__top">
+
+                     <div class="doctor-card__avatar-wrap">
+                        <img src="image/WhatsApp Image 2026-06-29 at 7.44.21 PM.jpeg" alt="نهي نبيل"
+                           class="doctor-card__avatar">
+                     </div>
+
+                     <div class="doctor-card__info">
+                        <h3 class="doctor-card__prefix">خبيرة نفسية <span class="doctor-card__name"> نهي نبيل</span>
+                        </h3>
+                        <p class="doctor-card__specialty">خبيرة نفسية</p>
+                     </div>
+
+                  </div>
+                  <div class="doctor-card__bottom">
+                     <p class="doctor-card__appointment">
+                        <span class="appointment-time">اليوم ٢٦ يونيو - ٢:٣٠ مساءاً</span>
+                        <span class="appointment-label"> ، الدخول بميعاد محدد</span>
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Left Column: Booking Form -->
+            <div class="col-12 col-lg-6 col-xl-5">
+               <div class="booking-card">
+                  <div class="booking-card__header">
+                     <h2 class="booking-card__title">ادخل بيـانات الحجز</h2>
+                  </div>
+                  <div class="booking-card__body">
+                     <form novalidate>
+
+                        <!-- Patient Name -->
+                        <div class="form-group mb-4">
+                           <div class="input-wrapper">
+                              <span class="input-icon"><i class="bi bi-person"></i></span>
+                              <input type="text" class="form-input" placeholder="إسم المريض الذي سيقوم بالكشف" required>
+                           </div>
+                        </div>
+
+                        <!-- Mobile Number -->
+                        <div class="form-group mb-4">
+                           <!-- <div class="input-wrapper input-wrapper--phone">
+                              <span class="input-icon"><i class="bi bi-telephone"></i></span>
+                              <input id="phone" type="tel" class="form-input" placeholder="رقم الموبايل"
+                                 aria-label="رقم الموبايل">
+
+                           </div> -->
+
+                           <div class="input-wrapper input-wrapper--phone">
+                              <span class="input-icon">
+                                 <i class="bi bi-telephone"></i>
+                              </span>
+
+                              <input id="phone" type="tel" class="form-input phone-input" placeholder="رقم الموبايل" required>
+                           </div>
+
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group mb-5">
+                           <div class="input-wrapper">
+                              <span class="input-icon"><i class="bi bi-envelope"></i></span>
+                              <input type="email" class="form-input" placeholder="البريد الإلكتروني (إختياري)"
+                                 aria-label="البريد الإلكتروني">
+                           </div>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="d-flex gap-3 justify-content-between">
+                           <button type="submit" class="btn btn-book flex-grow-1">احجز</button>
+                           <button type="button" class="btn btn-cancel">إلغاء</button>
+                        </div>
+
+                     </form>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+      </div>
+   </main>
+
+   <!-- Bootstrap JS -->
+   <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+   <!-- intl-tel-input library link -->
+   <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.2/build/js/intlTelInput.min.js"></script>
+ 
+    <!-- intl-tel-input library Script -->
+   <script>
+      const input = document.querySelector("#phone");
+
+      window.intlTelInput(input, {
+         initialCountry: "eg",
+         preferredCountries: ["eg", "sa", "ae"],
+         separateDialCode: true,
+         rtl: true
+      });
+   </script>
+
+</body>
+
+</html>

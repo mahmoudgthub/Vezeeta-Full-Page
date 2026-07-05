@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vezeeta Home Page</title>
+
+    <!-- Cairo Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- bootstrap cdn icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- font-awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Start Header Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#vezeetaNavbarOffcanvas" aria-controls="vezeetaNavbarOffcanvas">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-end text-bg-primary" tabindex="-1" id="vezeetaNavbarOffcanvas"
+                aria-labelledby="vezeetaNavbarOffcanvasLabel" style="background-color: var(--primary-blue);">
+                <div class="offcanvas-header border-bottom border-white-50 d-lg-none">
+                    <h5 class="offcanvas-title fw-bold text-white" id="vezeetaNavbarOffcanvasLabel">القائمة الرئيسية
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="إغلاق"></button>
+                </div>
+                <div class="offcanvas-body p-lg-0">
+                    <ul class="navbar-nav align-items-start align-items-lg-center gap-3 gap-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                                data-bs-toggle="dropdown">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1920px-Flag_of_Egypt.svg.png"
+                                    width="25" class="me-1" alt="Egypt"> مصر
+                            </a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">English</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">اتصل بنا</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">فيزيتا للأطباء</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-custom"
+                                href="../vezeeta login page/index.html">دخول</a></li>
+
+                        <li class="nav-item ms-lg-3 w-100 w-lg-auto">
+                            <a href="../vezeeta register page/index.html">
+                                <button class="btn btn-outline-light w-100 w-lg-auto"> انضم الآن</button>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+                <button id="themeBtn" class="btn btn-outline-light d-flex align-items-center justify-content-center"
+                    style="width: 36px; height: 36px;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a class="navbar-brand ms-lg-4 m-0" href="#">
+                    <img src="https://cdn-react.vezeeta.com/vezeeta-web-reactjs/jenkins-102/images/whitelogowithdotcom.png"
+                        alt="Vezeeta Logo">
+                </a>
+            </div>
+        </div>
+    </nav>
+    <!-- End Header Section -->
+
+    <!-- Start Slider Section -->
+    <section class="slider-section position-relative">
+        <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-bs-ride="carousel"
+            data-bs-interval="4000">
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="image/homecovernewen1-eg.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Slide 1">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="image/homecovernewen2-eg.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Slide 2">
+                    <div class="slide-overlay"></div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="image/homecovernewen3-eg.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Slide 3">
+                    <div class="slide-overlay"></div>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="container position-absolute top-0 start-50 translate-middle-x h-100 d-flex flex-column justify-content-between z-3 hero-content-wrapper">
+
+            <div class="hero-heading">
+                <h1>رعاية صحية لحياة أفضل ليك</h1>
+            </div>
+
+            <!-- Search Box Section -->
+            <main class="w-100 search-widget-wrapper">
+                <div class="vezeeta-widget mx-auto" role="search" aria-label="البحث عن دكتور">
+
+                    <div class="tabs-header" role="tablist">
+                        <button class="tab-btn active" role="tab" aria-selected="true" data-target="book-doctor">
+                            <div class="tab-content-wrapper">
+                                <div class="tab-text">
+                                    <span class="tab-title">احجز دكتور</span>
+                                    <span class="tab-subtitle">الفحص أو الإجراء</span>
+                                </div>
+                                <i class="bi bi-calendar-plus tab-icon"></i>
+                            </div>
+                        </button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-target="doctor-call">
+                            <div class="tab-content-wrapper">
+                                <div class="tab-text">
+                                    <span class="tab-title">مكالمة دكتور</span>
+                                    <span class="tab-subtitle">المتابعة عبر مكالمة مع دكتور</span>
+                                </div>
+                                <i class="bi bi-headset tab-icon"></i>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="search-body">
+                        <form class="search-form" id="search-form">
+
+                            <div class="search-field has-dropdown" tabindex="0">
+                                <div class="field-info">
+                                    <div class="label-row">
+                                        <i class="bi bi-stethoscope field-icon"></i>
+                                        <span class="field-label">أنا ابحث عن دكتور</span>
+                                    </div>
+                                    <div class="value-row">
+                                        <span class="field-value" id="specialty-value">اختار التخصص</span>
+                                    </div>
+                                </div>
+                                <i class="bi bi-chevron-down chevron-icon"></i>
+                                <ul class="dropdown-options">
+                                    <li>نفسي</li>
+                                    <li>اسنان</li>
+                                    <li>جلديه</li>
+                                    <li>اطفال</li>
+                                </ul>
+                            </div>
+
+                            <div class="search-field has-dropdown" tabindex="0">
+                                <div class="field-info">
+                                    <div class="label-row">
+                                        <i class="bi bi-geo-alt field-icon"></i>
+                                        <span class="field-label">في محافظة</span>
+                                    </div>
+                                    <div class="value-row">
+                                        <span class="field-value" id="governorate-value">اختار المحافظة</span>
+                                    </div>
+                                </div>
+                                <i class="bi bi-chevron-down chevron-icon"></i>
+                                <ul class="dropdown-options">
+                                    <li>قنا</li>
+                                    <li>القاهرة</li>
+                                    <li>الاسكندريه</li>
+                                    <li>الفيوم</li>
+                                    <li>أسوان</li>
+                                    <li>الأقصر</li>
+                                </ul>
+                            </div>
+
+                            <div class="search-field has-dropdown" tabindex="0">
+                                <div class="field-info">
+                                    <div class="label-row">
+                                        <i class="bi bi-geo-alt field-icon"></i>
+                                        <span class="field-label">في منطقة</span>
+                                    </div>
+                                    <div class="value-row">
+                                        <span class="field-value" id="area-value">اختار المنطقة</span>
+                                    </div>
+                                </div>
+                                <i class="bi bi-chevron-down chevron-icon"></i>
+                                <ul class="dropdown-options">
+                                    <li>كل المناطق</li>
+                                </ul>
+                            </div>
+
+                            <div class="search-field search-field-input" tabindex="0">
+                                <div class="field-info">
+                                    <div class="label-row">
+                                        <i class="bi bi-person-bounding-box field-icon"></i>
+                                        <label for="doctor-input" class="field-label">أو اكتب اسم</label>
+                                    </div>
+                                    <div class="value-row">
+                                        <input type="text" id="doctor-input" class="doctor-text-input"
+                                            placeholder="الدكتور او المستشفي">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="button" class="submit-btn" aria-label="ابحث"
+                                onclick="window.location.href='../vezeeta Reservation/index.html';">
+                                <span class="btn-text">ابحث</span>
+                                <i class="bi bi-search btn-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+    <!-- End Slider Section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script Section -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function () {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+
+            const dropdownFields = document.querySelectorAll('.search-field.has-dropdown');
+            dropdownFields.forEach(field => {
+                field.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    dropdownFields.forEach(otherField => {
+                        if (otherField !== field) {
+                            otherField.querySelector('.dropdown-options').classList.remove('show');
+                        }
+                    });
+                    const currentDropdown = this.querySelector('.dropdown-options');
+                    currentDropdown.classList.toggle('show');
+                });
+            });
+
+
+            const optionItems = document.querySelectorAll('.dropdown-options li');
+            optionItems.forEach(item => {
+                item.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    const parentField = this.closest('.search-field');
+                    const valueDisplay = parentField.querySelector('.field-value');
+                    valueDisplay.textContent = this.textContent;
+                    valueDisplay.style.color = '#333333';
+                    this.closest('.dropdown-options').classList.remove('show');
+                });
+            });
+
+            document.addEventListener('click', function () {
+                document.querySelectorAll('.dropdown-options').forEach(dropdown => {
+                    dropdown.classList.remove('show');
+                });
+            });
+
+
+            const searchForm = document.getElementById('search-form');
+            searchForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const targetPage = "search-results.html";
+                const specialty = document.getElementById('specialty-value').textContent;
+                const governorate = document.getElementById('governorate-value').textContent;
+                const area = document.getElementById('area-value').textContent;
+                const doctorName = document.getElementById('doctor-input').value;
+
+                const finalUrl = `${targetPage}?specialty=${encodeURIComponent(specialty)}&gov=${encodeURIComponent(governorate)}&area=${encodeURIComponent(area)}&search=${encodeURIComponent(doctorName)}`;
+                window.location.href = finalUrl;
+            });
+        });
+    </script>
+</body>
+
+</html>
